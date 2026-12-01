@@ -5,8 +5,9 @@
 
 동국대학교 팀 프로젝트 (5팀 최이손권) · 권준일, 손성준, 최나래
 
-## 0. 전체 보고서 보기
-<iframe src="https://canva.link/2g091e15hbp8vwp" width="100%" height="500"></iframe>
+<a href="https://canva.link/2g091e15hbp8vwp">
+  <img src="https://img.shields.io/badge/보고서%20바로보기-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
 
 ## 1. 한눈에 보기
