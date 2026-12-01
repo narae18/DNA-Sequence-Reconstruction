@@ -1,10 +1,12 @@
-# 🧬 BitFM — 비트 패킹 BWT/FM-Index 기반 DNA 서열 재구성
+# 🧬 BitFM — 비트 패킹 BWT/FM-Index 기반 DNA 서열 재구성 프로젝트
 
 > Reference Genome을 활용해, 잘게 쪼개진 Read들로부터 원본 DNA 서열을 복원하는 C++ 프로젝트입니다.
 > A/C/G/T를 **2bit로 패킹**하고 **XOR + popcount 비트 연산**으로 탐색을 가속했습니다.
 
-동국대학교 알고리즘 수업 팀 프로젝트 (5팀 최이손권) · 권준일, 손성준, 최나래
+동국대학교 팀 프로젝트 (5팀 최이손권) · 권준일, 손성준, 최나래
 
+## 0. 전체 보고서 보기
+<iframe src="https://canva.link/2g091e15hbp8vwp" width="100%" height="500"></iframe>
 ---
 
 ## 1. 한눈에 보기
