@@ -56,7 +56,7 @@ FM-Index 탐색에서는 Occ(누적 빈도) 값을 반복해서 조회합니다.
 
 ### A. FM-Index 기반 Mismatch-Tolerant Read Mapper (Reference 활용)
 
-FM-Index는 **exact match 전용**이라 mismatch가 있는 실제 Read에서는 매핑률이 **49.9%**까지 떨어집니다. 이를 보완하기 위해 5단계 파이프라인을 구성했습니다.
+FM-Index는 **exact match 전용**이라 mismatch가 있는 실제 Read에서는 매핑률이 49.9%까지 떨어집니다. 이를 보완하기 위해 5단계 파이프라인을 구성했습니다.
 
 ```
 Read ─▶ ① Pigeonhole 분할 ─▶ ② FM-Index 후보 탐색 ─▶ ③ Hamming Distance 검증
